@@ -3,46 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TIRZEC - Verificación Serie 1</title>
+  <title>TIRZEC - Verificación de Autenticidad</title>
   <style>
     body {
       margin: 0;
-      padding: 0 0 40px 0;
-      background-color: #ffffff;
+      padding: 0;
+      background-color: #1b2856; /* Azul oscuro de fondo para bordes en PC */
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      font-family: Arial, sans-serif;
+      justify-content: center;
+    }
+    .contenedor {
+      position: relative;
+      width: 100%;
+      max-width: 500px;
     }
     img {
       width: 100%;
-      max-width: 600px;
       height: auto;
       display: block;
     }
-    .boton {
-      margin-top: 24px;
-      padding: 16px 32px;
-      background-color: #1b365d;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 16px;
-      font-weight: bold;
-      border-radius: 8px;
-      text-align: center;
+    .boton-invisible {
+      position: absolute;
+      top: 93.3%;
+      left: 10%;
       width: 80%;
-      max-width: 320px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      height: 4.5%;
+      border-radius: 50px;
+      cursor: pointer;
+      display: block;
+      z-index: 10;
     }
   </style>
 </head>
 <body>
 
-  <img src="landing TIRZEC.jpg" alt="TIRZEC Serie 1">
-
-  <a href="https://www.quimfa.com.py/producto/tirzec-15/" class="boton">
-    VER MÁS INFORMACIÓN
-  </a>
+  <div class="contenedor">
+    <img src="landing TIRZEC.jpg" alt="TIRZEC Verificación">
+    
+    <a href="https://tirzecquimfa.github.io/TirZec/serie1.html
+" class="boton-invisible" aria-label="Visitar https://tirzec.com.py"></a>
+  </div>
 
 </body>
 </html>
